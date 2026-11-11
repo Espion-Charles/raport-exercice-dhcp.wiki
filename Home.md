@@ -1,7 +1,7 @@
 # Exercices de troubleshooting DHCP
 * Auteur : Espion_Charles
 * Date : 11/11/2026
-* Usage IAGs :+1: 
+* Usage IAGs none
 
 ## 1. Bug report
 Le bug s'est produit sûr des machines de type Linux.
