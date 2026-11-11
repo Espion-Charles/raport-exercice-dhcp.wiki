@@ -2,7 +2,7 @@
 * Auteur : Espion_Charles
 * Date : 11/11/2026
 * Usage IAGs none
-_Une partie de ce travail a été fait par extrapolation à cause d'un soucis au niveau de GNS3. La connectivité à internet ne fonctionne donc pas, certains points sont donc extrapolé._
+* _Une partie de ce travail a été fait par extrapolation à cause d'un soucis au niveau de GNS3. La connectivité à internet ne fonctionne donc pas, certains points sont donc extrapolé._
 
 ## 1. Bug report
 Le bug s'est produit sûr des machines de type Linux.
