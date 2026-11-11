@@ -25,4 +25,8 @@ La quatrième command utilisée est dig qui elle montre un élément non attendu
 Les connectivité entre les machines est correcte comme le montre les commandes "ip a", "netstat -r" et "ping". Internet est aussi pingable, mais pas lorsqu'un nom de domaine est entré, indiquant une erreur dans la résolution du nom.
 Le problème devient apparent lorsque la commande dig est utilisée : une erreur s'affiche expliquant que la communication a été refusé, avec l'ip adresse du server dhcp.
 
-La p
+L'hypothèse la plus probable est que l'IP adresse du DNS dans le fichier de configuration du dhcp a été mal encodée et qu'il faut la corrigé.
+
+## 4. Proposition de solution
+La solution serait de vérifier le fichier de configuration du dhcp et il montre bien dans ce cas-ci que l'ip adresse du dns n'est pas la bonne. Il faut la changer.
+En la changeant, on voit bien qu'il n'y a plus d'erreur avec dig.
